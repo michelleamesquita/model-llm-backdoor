@@ -1,0 +1,4 @@
+flask==3.0.0
+torch==2.1.0
+modelscan==0.8.1
+
